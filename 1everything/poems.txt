@@ -454,3 +454,18 @@ and watched as it reached
 and watched as it continued
 and watched as your castle
 crumbled.
+===
+title: cone
+set: helterskelter
+info: update later
+---
+i see promises broken, before they are made
+and lamenters mourning, before they are met.
+i see fractals in the way forward
+yet i cannot help but pull my legs to my chest
+and clasp my hands as if bound by rope,
+resigning myself to these cold walls.
+each breath that escapes, a memory of an unlived future,
+condenses against narrowing metal.
+i count down from forever
+amidst a coven of stars.
