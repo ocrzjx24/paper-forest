@@ -319,7 +319,7 @@ a fellow feeling,
 is what i find
 when i'm by your side
 ===
-title: An Estival Walk
+title: Estival Walk
 set:
 info: update later
 ---
