@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,26 +13,39 @@
     <main>
         <h1>jason xie</h1>
 
-        <nav class="linkset">
-            <a href="kon/index.html" class="linkout">
-                <span><span class="star">✸</span> king of nothing</span>
-                <small>jun 2025</small>
-            </a>
-
-            <a href="agespast/index.html" class="linkout">
-                <span><span class="star">✸</span> ages past</span>
-                <small>jan 2026</small>
-            </a>
-
-            <div class="linkout wip">
-                <span><span class="star">✸</span> helterskelter</span>
-                <small>work in progress</small>
-            </div>
-
+        <!-- main archive -->
+        <nav class="linkset" id="main-menu">
             <a href="1everything/index.html" class="linkout allclass">
                 <span><span class="star">↻</span> [everything]</span>
                 <small>all poems in plaintext</small>
             </a>
+
+            <button class="linkout menu-toggle collections-toggle" id="collections-open">
+                <span>→ collections</span>
+                <small>curated projects</small>
+            </button>
+        </nav>
+
+        <!-- collections menu -->
+        <nav class="linkset" id="collections-menu" hidden>
+            <button class="linkout menu-toggle" id="collections-back">
+                <span>← back</span>
+            </button>
+
+            <a href="kon/index.html" class="linkout">
+                <span><span class="star">🜲</span> king of nothing</span>
+                <small>jun 2025</small>
+            </a>
+
+            <a href="agespast/index.html" class="linkout">
+                <span><span class="star">⧗</span> ages past</span>
+                <small>jan 2026</small>
+            </a>
+
+            <div class="linkout wip">
+                <span><span class="star">🛏</span> helterskelter</span>
+                <small>work in progress</small>
+            </div>
         </nav>
     </main>
 </body>
