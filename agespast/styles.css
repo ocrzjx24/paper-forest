@@ -30,23 +30,36 @@ main { width: 90%; max-width: 680px; margin: 8rem auto; }
     left: 30px;
     right: 30px;
     display: flex;
-    gap: 20px;
+    justify-content: space-between;
+    align-items: flex-start;
+}
 
-    > * {
-        background: none;
-        border: 0;
-        padding: 0;
-        color: var(--ink);
-        font: 11px 'Space Mono', monospace;
-        letter-spacing: 0.04em;
-        text-decoration: none;
-        cursor: pointer;
-        transition: color 0.6s, opacity 0.2s;
+.nav-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+}
 
-        &:hover { opacity: 0.55; }
-    }
+.top-nav a,
+.top-nav button {
+    display: inline-block;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    font: 11px 'Space Mono', monospace;
+    letter-spacing: 0.04em;
+    line-height: normal;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
 
-    a { margin-right: auto; }
+.top-nav a:hover,
+.top-nav button:hover {
+    color: #7b91b8;
 }
 
 /* carousel */
@@ -91,6 +104,7 @@ dialog {
     border: 0;
     background: var(--white);
     color: var(--blue);
+    font: 11px 'EB Garamond', monospace;
     text-align: left;
 
     &::backdrop { background: rgb(0 0 0 / 0.65); }
