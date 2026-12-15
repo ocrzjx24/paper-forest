@@ -319,7 +319,7 @@ a fellow feeling,
 is what i find
 when i'm by your side
 ===
-title: August Evening Stroll
+title: Estival Walk
 set:
 info: update later
 ---
@@ -332,7 +332,7 @@ and the sun shines so beautifully
 (and blinds me, because of
 how low it hangs).
 ===
-title: A Reminder of Those Friends We Have
+title: A Reminder of The Friends We Have
 set:
 info: update later
 ---
