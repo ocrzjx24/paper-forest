@@ -220,7 +220,7 @@ it wrote your name in reverse
 
 shapes, voices in the smoke
 i was tempted to understand
-i cursed myself, i ran away into the fumes
+i cursed myself, i ran deeper into the fumes
 just to trip over my own footprints
 ===
 title: ages past (i)
@@ -482,3 +482,16 @@ each breath that escapes me simply
 condenses against cold, narrowing metal.
 i see everything i will ever want,
 yet i shut my eyes and count.
+===
+title: armor
+set: helterskelter
+info: update later
+---
+are your bones as weathered as mine, your thoughts as windswept?
+your plates as thick, as fog-like, your mail as unyielding?
+those songs you recite would irk me -- no, irk is wrong --
+they would suspend me, with parted lips and flimsy knees.
+you were only restless to live harder, freer (i think, i hope).
+my bruises press against unblemished steel, i know i am 
+shapelessness inside of a perfect shape. you’re still here?
+i pry my lips to sing and let my knees fold. i’ll walk it off.
